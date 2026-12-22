@@ -1,11 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="10" fill="#14171A"/>
-  <circle cx="32" cy="32" r="22" stroke="#F4F0E8" stroke-opacity="0.28" stroke-width="1.25"/>
-  <circle cx="32" cy="32" r="14" stroke="#C24628" stroke-width="1.5"/>
-  <line x1="32" y1="6" x2="32" y2="14" stroke="#F4F0E8" stroke-width="1.25"/>
-  <line x1="32" y1="50" x2="32" y2="58" stroke="#F4F0E8" stroke-width="1.25"/>
-  <line x1="6" y1="32" x2="14" y2="32" stroke="#F4F0E8" stroke-width="1.25"/>
-  <line x1="50" y1="32" x2="58" y2="32" stroke="#F4F0E8" stroke-width="1.25"/>
-  <circle cx="32" cy="32" r="3.5" fill="#C24628"/>
-  <circle cx="43.5" cy="22.5" r="2.2" fill="#4FA3AA"/>
+  <rect width="64" height="64" fill="#0038FF"/>
+  <rect x="8" y="8" width="48" height="48" stroke="#C8FF00" stroke-width="4"/>
+  <text x="32" y="42" text-anchor="middle" fill="#FFFFFF" font-family="Arial Black, sans-serif" font-weight="900" font-size="26" letter-spacing="-1">DS</text>
 </svg>
