@@ -4,483 +4,451 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dhilan Saluja</title>
-  <meta name="description" content="Dhilan Saluja. Exoplanet research at Harvard & Smithsonian CfA, Well Water Finders Water for Earth research, sustainable rocketry, Project Green Schools, St. Mark's activities, and dhilan.talks on YouTube." />
+  <meta name="description" content="Dhilan Saluja. Exoplanet research at Harvard & Smithsonian CfA, Well Water Finders Water for Earth farm research, sustainable rocketry, Project Green Schools, and dhilan.talks on YouTube." />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=3" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
 </head>
 <body>
-  <!-- Subtle ambient starfield background layer -->
-  <canvas id="bg-stars" class="bg-stars" aria-hidden="true"></canvas>
+  <!-- FULL-BLEED INTERACTIVE COBALT HERO WITH DUAL-MODE PHYSICS CANVAS -->
+  <section class="hero" id="top">
+    <canvas id="field-canvas" class="field-canvas" aria-hidden="true"></canvas>
 
-  <!-- Minimal Sleek Top Nav -->
-  <header class="nav-wrap" id="top">
-    <div class="nav-inner">
-      <a class="nav-brand" href="#top">
-        <span class="nav-dot" aria-hidden="true"></span>
-        <span>Dhilan Saluja</span>
-      </a>
-
-      <nav class="nav-links" aria-label="Primary">
+    <header class="topbar">
+      <a class="topbar-brand" href="#top">DHILAN SALUJA</a>
+      <nav class="topbar-nav" aria-label="Primary">
         <a href="#work">Work</a>
+        <a href="#questions">Rabbit Holes</a>
         <a href="#youtube">dhilan.talks</a>
-        <a href="#activities">Activities</a>
-        <a href="#honors">Honors</a>
+        <a href="#record">Now &amp; Honors</a>
         <a href="#contact">Contact</a>
       </nav>
+    </header>
 
-      <a class="nav-cta" href="mailto:dhilan.saluja@gmail.com">Email Me</a>
+    <div class="hero-inner">
+      <h1 class="hero-display">
+        <span>DHILAN</span>
+        <span>SALUJA</span>
+      </h1>
+
+      <div class="hero-bottom">
+        <p class="hero-bio">
+          High schooler in Dallas splitting my time between exoplanet interiors at Harvard's Center for Astrophysics, hunting down Texas farms that need free groundwater surveys for Well Water Finders, building sustainable competition rockets, and explaining climate tech to 1,500+ people on YouTube.
+        </p>
+
+        <div class="hero-links">
+          <a class="ink-link" href="#work">My work ↓</a>
+          <a class="ink-link" href="https://www.youtube.com/@DhilanSaluja" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+          <a class="ink-link" href="https://www.linkedin.com/in/dhilansaluja/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="ink-link" href="mailto:dhilan.saluja@gmail.com">Email ↗</a>
+        </div>
+      </div>
     </div>
-  </header>
+
+    <div class="canvas-hud">
+      <span class="hud-hint" id="hud-hint">Move cursor to warp contours. Click anywhere to launch an orbit.</span>
+      <div class="hud-actions">
+        <div class="hud-modes" role="group" aria-label="Canvas physics mode">
+          <button type="button" class="hud-btn is-active" data-canvas-mode="orbit">ORBIT</button>
+          <button type="button" class="hud-btn" data-canvas-mode="ping">AQUIFER PING</button>
+        </div>
+        <span id="orbit-count">ORBITS: 4</span>
+        <button type="button" id="reset-sim" class="hud-btn">RESET</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGH-CONTRAST CHARTREUSE RIBBON (ZERO AP SCORES, ZERO CLUBS) -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>HARVARD &amp; SMITHSONIAN CFA</span>
+      <span class="sq"></span>
+      <span>WELL WATER FINDERS · WATER FOR EARTH</span>
+      <span class="sq"></span>
+      <span>DHILAN.TALKS · 1,500+ ON YOUTUBE</span>
+      <span class="sq"></span>
+      <span>SUSTAINABLE ROCKETRY CAPTAIN</span>
+      <span class="sq"></span>
+      <span>PROJECT GREEN SCHOOLS</span>
+      <span class="sq"></span>
+      <span>AIME QUALIFIER</span>
+      <span class="sq"></span>
+      <span>SCHOLASTIC NATIONAL GOLD MEDAL</span>
+      <span class="sq"></span>
+      <span>DALLAS, TEXAS</span>
+      <span class="sq"></span>
+      <span>HARVARD &amp; SMITHSONIAN CFA</span>
+      <span class="sq"></span>
+      <span>WELL WATER FINDERS · WATER FOR EARTH</span>
+      <span class="sq"></span>
+      <span>DHILAN.TALKS · 1,500+ ON YOUTUBE</span>
+      <span class="sq"></span>
+      <span>SUSTAINABLE ROCKETRY CAPTAIN</span>
+      <span class="sq"></span>
+      <span>PROJECT GREEN SCHOOLS</span>
+      <span class="sq"></span>
+      <span>AIME QUALIFIER</span>
+      <span class="sq"></span>
+      <span>SCHOLASTIC NATIONAL GOLD MEDAL</span>
+      <span class="sq"></span>
+      <span>DALLAS, TEXAS</span>
+      <span class="sq"></span>
+    </div>
+  </div>
 
   <main>
-    <!-- CINEMATIC INTERACTIVE 3D PLANET HERO -->
-    <section class="hero">
-      <div class="container hero-layout">
-        <div class="hero-copy">
-          <p class="hero-kicker">St. Mark's School of Texas · Dallas, TX</p>
+    <!-- WORK: FULL-BLEED INTERACTIVE INDEX ROWS -->
+    <section class="work-section" id="work">
+      <div class="work-header">
+        <h2>WHAT I'M BUILDING &amp; RESEARCHING</h2>
+        <p class="work-hint">Click any row to expand or collapse.</p>
+      </div>
 
-          <h1 class="hero-title">Dhilan Saluja</h1>
+      <div class="work-list" role="list">
+        <!-- Row 1: Harvard CfA -->
+        <article class="work-item is-open" role="listitem">
+          <button type="button" class="work-trigger" aria-expanded="true" aria-controls="panel-cfa">
+            <span class="work-num">1</span>
+            <span class="work-name">Center for Astrophysics | Harvard &amp; Smithsonian</span>
+            <span class="work-role">Research Intern</span>
+            <span class="work-time">Sep 2026 to Present</span>
+            <span class="work-sign" aria-hidden="true">−</span>
+          </button>
+          <div class="work-panel" id="panel-cfa">
+            <div class="work-panel-grid">
+              <div class="work-panel-lead">
+                <p>
+                  Mentored astrophysics research through Harvard University looking at the internal composition and thermal history of exoplanets.
+                </p>
+                <p>
+                  Most of my work involves digging through planetary interior models, structuring datasets in Excel, and running quantitative analysis on how rocky and volatile-rich exoplanets cool over billions of years.
+                </p>
+              </div>
+              <div class="work-panel-meta">
+                <div>
+                  <span class="meta-k">Location</span>
+                  <span class="meta-v">Remote (Dallas / Frisco, TX)</span>
+                </div>
+                <div>
+                  <span class="meta-k">Institution</span>
+                  <span class="meta-v">Harvard University</span>
+                </div>
+                <div>
+                  <span class="meta-k">Focus</span>
+                  <span class="meta-v">Astrophysics, Data Analysis, Research, Microsoft Excel</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
 
-          <p class="hero-bio">
-            Student researcher, aerospace builder, and climate tech creator. I study exoplanet interiors at Harvard's Center for Astrophysics, search for farms that qualify for Well Water Finders' Water for Earth program, captain an 11-member sustainable rocketry team, and run a YouTube channel with over 1,500 subscribers.
+        <!-- Row 2: Well Water Finders -->
+        <article class="work-item is-open" role="listitem">
+          <button type="button" class="work-trigger" aria-expanded="true" aria-controls="panel-wwf">
+            <span class="work-num">2</span>
+            <span class="work-name">Well Water Finders (Water for Earth)</span>
+            <span class="work-role">Farm Research</span>
+            <span class="work-time">Current</span>
+            <span class="work-sign" aria-hidden="true">−</span>
+          </button>
+          <div class="work-panel" id="panel-wwf">
+            <div class="work-panel-grid">
+              <div class="work-panel-lead">
+                <p>
+                  Current research with Well Water Finders searching for the best candidate farms to apply to their Water for Earth program.
+                </p>
+                <p>
+                  Water for Earth donates free non-invasive groundwater surveys to qualifying projects that help local communities or the environment. I look for farms across Texas and nearby states where finding reliable groundwater without blind drilling will have the highest real-world impact.
+                </p>
+              </div>
+              <div class="work-panel-meta">
+                <div>
+                  <span class="meta-k">Program</span>
+                  <span class="meta-v">Water for Earth</span>
+                </div>
+                <div>
+                  <span class="meta-k">Region</span>
+                  <span class="meta-v">Texas &amp; Surrounding Service Area</span>
+                </div>
+                <div>
+                  <span class="meta-k">Focus</span>
+                  <span class="meta-v">Groundwater Intelligence, Farm Screening, Climate Tech</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Row 3: St. Mark's Sustainable Rocketry -->
+        <article class="work-item" role="listitem">
+          <button type="button" class="work-trigger" aria-expanded="false" aria-controls="panel-rocketry">
+            <span class="work-num">3</span>
+            <span class="work-name">St. Mark's Sustainable Rocketry Team</span>
+            <span class="work-role">Founder &amp; Captain</span>
+            <span class="work-time">Aug 2026 to Present</span>
+            <span class="work-sign" aria-hidden="true">+</span>
+          </button>
+          <div class="work-panel" id="panel-rocketry" hidden>
+            <div class="work-panel-grid">
+              <div class="work-panel-lead">
+                <p>
+                  Founded and captain an 11-member student engineering team competing in the American Rocketry Challenge.
+                </p>
+                <p>
+                  We handle the full build cycle from airframe design and prototyping to launch tests, with an intentional push to integrate sustainable materials directly into our competition rockets.
+                </p>
+              </div>
+              <div class="work-panel-meta">
+                <div>
+                  <span class="meta-k">Competition</span>
+                  <span class="meta-v">American Rocketry Challenge</span>
+                </div>
+                <div>
+                  <span class="meta-k">Location</span>
+                  <span class="meta-v">Dallas, TX (On-site)</span>
+                </div>
+                <div>
+                  <span class="meta-k">Focus</span>
+                  <span class="meta-v">Rocket Design, Prototyping, Sustainable Materials, Leadership</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Row 4: Project Green Schools -->
+        <article class="work-item" role="listitem">
+          <button type="button" class="work-trigger" aria-expanded="false" aria-controls="panel-pgs">
+            <span class="work-num">4</span>
+            <span class="work-name">Project Green Schools</span>
+            <span class="work-role">National Youth Council</span>
+            <span class="work-time">Dec 2026 to Present</span>
+            <span class="work-sign" aria-hidden="true">+</span>
+          </button>
+          <div class="work-panel" id="panel-pgs" hidden>
+            <div class="work-panel-grid">
+              <div class="work-panel-lead">
+                <p>
+                  Serving on the Reduced Inequalities Committee of the National Youth Council.
+                </p>
+                <p>
+                  Working with student leaders across the country on environmental policy, community outreach, and making sustainability resources reach communities that usually get left out.
+                </p>
+              </div>
+              <div class="work-panel-meta">
+                <div>
+                  <span class="meta-k">Committee</span>
+                  <span class="meta-v">Reduced Inequalities Committee</span>
+                </div>
+                <div>
+                  <span class="meta-k">Scope</span>
+                  <span class="meta-v">National Youth Council</span>
+                </div>
+                <div>
+                  <span class="meta-k">Focus</span>
+                  <span class="meta-v">Environmental Policy, Public Policy, Sustainability</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- NON-LINKEDIN SECTION: QUESTIONS & RABBIT HOLES I'M OBSESSED WITH -->
+    <section class="questions-section" id="questions">
+      <div class="questions-head">
+        <h2>RABBIT HOLES I'M DIGGING INTO</h2>
+        <p>Not resume bullets. Just the actual questions that keep me reading at midnight.</p>
+      </div>
+
+      <div class="q-grid">
+        <button type="button" class="q-cell is-selected" data-q="0">
+          <span class="q-tag">01 / EXOPLANETS</span>
+          <strong>Why do some rocky planets stay volcanically alive for billions of years while others go cold?</strong>
+        </button>
+
+        <button type="button" class="q-cell" data-q="1">
+          <span class="q-tag">02 / GROUNDWATER</span>
+          <strong>Why are farms still paying thousands to drill dry holes when non-invasive aquifer mapping exists?</strong>
+        </button>
+
+        <button type="button" class="q-cell" data-q="2">
+          <span class="q-tag">03 / ROCKETS</span>
+          <strong>How much of a competition rocket can be built with greener materials before flight performance drops?</strong>
+        </button>
+
+        <button type="button" class="q-cell" data-q="3">
+          <span class="q-tag">04 / CLIMATE MEDIA</span>
+          <strong>How do you explain weird energy hardware in under a minute without watering down the science?</strong>
+        </button>
+      </div>
+
+      <div class="q-readout" id="q-readout" aria-live="polite">
+        <span class="q-readout-label" id="q-readout-label">NOTE 01 · EXOPLANETS</span>
+        <p id="q-readout-text">
+          Internal heat drives everything from magnetic fields to outgassing. Digging into mantle cooling models at the CfA shows how small differences in core fraction or composition completely rewrite a planet's long-term evolution.
+        </p>
+      </div>
+    </section>
+
+    <!-- DHILAN.TALKS: RAW BLACK + CHARTREUSE YOUTUBE STUDIO + INTERACTIVE TOPIC PITCH -->
+    <section class="yt-section" id="youtube">
+      <div class="yt-inner">
+        <div class="yt-left">
+          <div class="yt-tag">YOUTUBE · CHANNEL: DHILAN SALUJA (@DHILANSALUJA)</div>
+          <h2 class="yt-title">dhilan.talks</h2>
+          <p class="yt-quote">"I post about unique energy and climate solutions."</p>
+          <p class="yt-desc">
+            Most climate coverage is either too depressing or buried in academic jargon. On dhilan.talks, I break down strange, real climate tech and energy ideas in plain English for over 1,500 subscribers on YouTube.
           </p>
 
-          <div class="hero-actions">
-            <a class="btn-solid" href="#work">Explore Work</a>
-            <a class="btn-outline" href="https://www.youtube.com/@DhilanSaluja" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
-            <a class="btn-outline" href="https://www.linkedin.com/in/dhilansaluja/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          </div>
-
-          <div class="hero-stats">
-            <div class="stat-pill">
-              <span class="stat-val">Harvard CfA</span>
-              <span class="stat-lbl">Exoplanet Research</span>
-            </div>
-            <div class="stat-pill">
-              <span class="stat-val">1,500+</span>
-              <span class="stat-lbl">YouTube Subscribers</span>
-            </div>
-            <div class="stat-pill">
-              <span class="stat-val">11 Members</span>
-              <span class="stat-lbl">Rocketry Team Captain</span>
-            </div>
-            <div class="stat-pill">
-              <span class="stat-val">AP Gov 5/5</span>
-              <span class="stat-lbl">College Board Score</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- REAL 3D INTERACTIVE SPHERE ENGINE -->
-        <div class="planet-stage">
-          <div class="planet-frame">
-            <canvas id="planet-canvas" class="planet-canvas" aria-label="Interactive 3D planetary simulation. Drag to rotate."></canvas>
-            <div class="planet-caption" id="planet-caption">
-              <span class="planet-caption-dot" id="planet-dot"></span>
-              <span id="planet-caption-text">Exoplanet Thermal Interior · Drag to spin</span>
-            </div>
-          </div>
-
-          <div class="planet-modes" role="tablist" aria-label="Switch 3D simulation mode">
-            <button type="button" class="mode-btn is-active" role="tab" aria-selected="true" data-mode="exoplanet">
-              Exoplanet Core
-            </button>
-            <button type="button" class="mode-btn" role="tab" aria-selected="false" data-mode="aquifer">
-              Earth &amp; Aquifers
-            </button>
-            <button type="button" class="mode-btn" role="tab" aria-selected="false" data-mode="launch">
-              Rocket Launch
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- RESEARCH & EXPERIENCE -->
-    <section class="section" id="work">
-      <div class="container">
-        <div class="sec-head">
-          <h2>Research &amp; Leadership</h2>
-          <p>Current research, engineering, and national policy work.</p>
-        </div>
-
-        <div class="work-grid">
-          <!-- Featured Full-Width Panel 1: Harvard CfA -->
-          <article class="panel panel-wide panel-amber spotlight">
-            <div class="panel-top">
-              <span class="panel-org">Harvard University · Center for Astrophysics | Harvard &amp; Smithsonian</span>
-              <span class="panel-date">Sep 2026 to Present · Remote</span>
-            </div>
-            <div class="panel-split">
-              <div>
-                <h3>Research Intern, Center for Astrophysics</h3>
-                <p class="panel-desc">
-                  Conducting mentored astrophysics research on the internal composition and thermal history of exoplanets. My work focuses on planetary interior models, organizing quantitative datasets in Excel, and analyzing how different exoplanet structures cool and evolve over time.
-                </p>
-              </div>
-              <div class="panel-tags">
-                <span>Astrophysics</span>
-                <span>Exoplanet Interiors</span>
-                <span>Data Analysis</span>
-                <span>Research Skills</span>
-                <span>Microsoft Excel</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Featured Full-Width Panel 2: Well Water Finders -->
-          <article class="panel panel-wide panel-emerald spotlight">
-            <div class="panel-top">
-              <span class="panel-org">Well Water Finders · Water for Earth Program</span>
-              <span class="panel-date">Current Research · Texas Region</span>
-            </div>
-            <div class="panel-split">
-              <div>
-                <h3>Groundwater &amp; Candidate Farm Research</h3>
-                <p class="panel-desc">
-                  Researching farms across Texas and nearby states to identify the strongest candidates to apply for Well Water Finders' Water for Earth program. Water for Earth donates complimentary non-invasive groundwater surveys to qualifying projects that benefit local communities or the environment, and my job is finding farms where reliable subsurface water mapping will make the biggest difference.
-                </p>
-              </div>
-              <div class="panel-tags">
-                <span>Well Water Finders</span>
-                <span>Water for Earth</span>
-                <span>Groundwater Intelligence</span>
-                <span>Sustainability</span>
-                <span>Climate Tech</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Side-by-side Panel 3: Sustainable Rocketry -->
-          <article class="panel panel-amber spotlight">
-            <div class="panel-top">
-              <span class="panel-org">American Rocketry Challenge</span>
-              <span class="panel-date">Aug 2026 to Present · Dallas, TX</span>
-            </div>
-            <h3>Founder &amp; Captain, St. Mark's Sustainable Rocketry Team</h3>
-            <p class="panel-desc">
-              Founded and lead an 11-member student engineering team competing in the American Rocketry Challenge. I oversee rocket design, iterative prototyping, and flight testing while working sustainable materials directly into our competition rockets.
-            </p>
-            <div class="panel-tags">
-              <span>Aerospace Design</span>
-              <span>Prototyping</span>
-              <span>Sustainable Materials</span>
-              <span>Leadership</span>
-            </div>
-          </article>
-
-          <!-- Side-by-side Panel 4: Project Green Schools -->
-          <article class="panel panel-emerald spotlight">
-            <div class="panel-top">
-              <span class="panel-org">Project Green Schools</span>
-              <span class="panel-date">Dec 2026 to Present · National</span>
-            </div>
-            <h3>National Youth Council Member</h3>
-            <p class="panel-desc">
-              Serving on the Reduced Inequalities Committee alongside student leaders across the country. Working on environmental policy, community outreach, and practical climate solutions designed to reach underserved communities.
-            </p>
-            <div class="panel-tags">
-              <span>Reduced Inequalities</span>
-              <span>Environmental Policy</span>
-              <span>Public Policy</span>
-              <span>Teamwork</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- DHILAN.TALKS YOUTUBE STUDIO SHOWCASE -->
-    <section class="section" id="youtube">
-      <div class="container">
-        <div class="yt-deck spotlight">
-          <div class="yt-copy">
-            <div class="yt-live-row">
-              <span class="yt-play-badge" aria-hidden="true">▶</span>
-              <span>YouTube Channel · Dhilan Saluja (@DhilanSaluja)</span>
-            </div>
-            <h2 class="yt-heading">dhilan.talks</h2>
-            <p class="yt-bio-quote">"I post about unique energy and climate solutions."</p>
-            <p class="yt-text">
-              On my Dhilan Saluja YouTube channel, I make videos under dhilan.talks breaking down climate technology, clean energy breakthroughs, and environmental ideas clearly so anyone can follow along. Over 1,500 subscribers tune in to watch the series.
-            </p>
-            <div class="yt-actions">
-              <a class="btn-amber" href="https://www.youtube.com/@DhilanSaluja" target="_blank" rel="noopener noreferrer">
-                Watch @DhilanSaluja on YouTube ↗
-              </a>
-            </div>
-          </div>
-
-          <div class="yt-metrics">
-            <div class="yt-metric-big">
-              <span class="yt-number">1,500+</span>
-              <span class="yt-sublabel">YouTube Subscribers</span>
-            </div>
-            <div class="yt-topics">
-              <span>Climate Tech</span>
-              <span>Clean Energy</span>
-              <span>Water &amp; Earth Systems</span>
-              <span>Energy Policy</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CAMPUS ACTIVITIES & CLUBS (ALL 12 ACTIVITIES WITH INTERACTIVE FILTERING) -->
-    <section class="section" id="activities">
-      <div class="container">
-        <div class="sec-head sec-head-row">
-          <div>
-            <h2>Clubs &amp; Activities</h2>
-            <p>12 organizations across engineering, science, policy, and student leadership at St. Mark's.</p>
-          </div>
-          <div class="act-filters" role="tablist" aria-label="Filter activities by category">
-            <button type="button" class="act-tab is-active" role="tab" aria-selected="true" data-cat="all">All (12)</button>
-            <button type="button" class="act-tab" role="tab" aria-selected="false" data-cat="leadership">Leadership (3)</button>
-            <button type="button" class="act-tab" role="tab" aria-selected="false" data-cat="stem">STEM &amp; Ecology (7)</button>
-            <button type="button" class="act-tab" role="tab" aria-selected="false" data-cat="policy">Policy &amp; Global (4)</button>
-          </div>
-        </div>
-
-        <div class="act-grid" id="act-grid">
-          <div class="act-item act-item--lead spotlight" data-cats="leadership stem">
-            <div class="act-top">
-              <h3>Sustainable Rocketry Team</h3>
-              <span class="role-badge role-badge--lead">Founder &amp; Captain</span>
-            </div>
-            <span class="act-cat">Engineering · Leadership</span>
-          </div>
-
-          <div class="act-item act-item--lead spotlight" data-cats="leadership policy">
-            <div class="act-top">
-              <h3>Student Government</h3>
-              <span class="role-badge role-badge--lead">Class Secretary</span>
-            </div>
-            <span class="act-cat">Governance · Leadership</span>
-          </div>
-
-          <div class="act-item act-item--lead spotlight" data-cats="leadership">
-            <div class="act-top">
-              <h3>Telos</h3>
-              <span class="role-badge role-badge--lead">Representative</span>
-            </div>
-            <span class="act-cat">Campus Leadership</span>
-          </div>
-
-          <div class="act-item spotlight" data-cats="stem">
-            <div class="act-top">
-              <h3>Prairie Restoration Crew</h3>
-              <span class="role-badge">Member</span>
-            </div>
-            <span class="act-cat">Ecology &amp; Environment</span>
-          </div>
-
-          <div class="act-item spotlight" data-cats="stem">
-            <div class="act-top">
-              <h3>Scientific Marksmen</h3>
-              <span class="role-badge">Member</span>
-            </div>
-            <span class="act-cat">Science</span>
-          </div>
-
-          <div class="act-item spotlight" data-cats="stem">
-            <div class="act-top">
-              <h3>Math Team</h3>
-              <span class="role-badge">Member</span>
-            </div>
-            <span class="act-cat">Mathematics</span>
-          </div>
-
-          <div class="act-item spotlight" data-cats="stem">
-            <div class="act-top">
-              <h3>Physics Club</h3>
-              <span class="role-badge">Member</span>
-            </div>
-            <span class="act-cat">Physical Sciences</span>
-          </div>
-
-          <div class="act-item spotlight" data-cats="stem">
-            <div class="act-top">
-              <h3>Biology Club</h3>
-              <span class="role-badge">Member</span>
-            </div>
-            <span class="act-cat">Life Sciences</span>
-          </div>
-
-          <div class="act-item spotlight" data-cats="stem">
-            <div class="act-top">
-              <h3>Chemistry Club</h3>
-              <span class="role-badge">Member</span>
-            </div>
-            <span class="act-cat">Chemical Sciences</span>
-          </div>
-
-          <div class="act-item spotlight" data-cats="policy">
-            <div class="act-top">
-              <h3>Model United Nations (MUN)</h3>
-              <span class="role-badge">Member</span>
-            </div>
-            <span class="act-cat">International Affairs</span>
-          </div>
-
-          <div class="act-item spotlight" data-cats="policy">
-            <div class="act-top">
-              <h3>Junior World Affairs Council (JWAC)</h3>
-              <span class="role-badge">Member</span>
-            </div>
-            <span class="act-cat">Global Affairs</span>
-          </div>
-
-          <div class="act-item spotlight" data-cats="policy">
-            <div class="act-top">
-              <h3>International Public Policy Forum (IPPF)</h3>
-              <span class="role-badge">Team member</span>
-            </div>
-            <span class="act-cat">Public Policy Debate</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- HONORS, EDUCATION & SKILLS (STRICTLY EXCLUDING THE TWO ORGANIZATIONS) -->
-    <section class="section" id="honors">
-      <div class="container">
-        <div class="sec-head">
-          <h2>Education, Scores &amp; Honors</h2>
-        </div>
-
-        <div class="record-grid">
-          <!-- Left: Education + AP Score -->
-          <div class="record-stack">
-            <div class="panel spotlight">
-              <div class="panel-top">
-                <span class="panel-org">Education</span>
-                <span class="panel-date">2026 to 2030</span>
-              </div>
-              <h3>St. Mark's School of Texas</h3>
-              <p class="panel-desc">High School Diploma · Dallas, Texas. Active across 12 campus clubs including Sustainable Rocketry Team (Founder &amp; Captain) and Student Government (Class Secretary).</p>
-            </div>
-
-            <div class="panel panel-score spotlight">
-              <div>
-                <span class="panel-org">Test Score · College Board</span>
-                <h3>AP Government</h3>
-                <p class="panel-desc">Earned the highest possible score on the Advanced Placement Government exam.</p>
-              </div>
-              <div class="score-pill">5<span>/5</span></div>
-            </div>
-
-            <div class="panel spotlight">
-              <div class="panel-top">
-                <span class="panel-org">Skills &amp; Languages</span>
-              </div>
-              <div class="panel-tags">
-                <span>Astrophysics</span>
-                <span>Data Analysis</span>
-                <span>Research Skills</span>
-                <span>Microsoft Excel</span>
-                <span>Environmental Policy</span>
-                <span>Public Policy</span>
-                <span>Energy</span>
-                <span>Sustainability</span>
-                <span>Prototyping</span>
-                <span>React Native</span>
-                <span>Creative Writing</span>
-                <span>Public Speaking</span>
-                <span>Leadership</span>
-                <span>Teamwork</span>
-              </div>
-              <div class="lang-line">
-                <span><strong>English</strong> (Native / Bilingual)</span>
-                <span><strong>Spanish</strong> (Limited Working)</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Selected Honors -->
-          <div class="panel honors-panel spotlight">
-            <div class="panel-top">
-              <span class="panel-org">Selected Honors &amp; Awards</span>
-            </div>
-
-            <ol class="honors-items">
-              <li>
-                <span class="h-letter">A)</span>
-                <div>
-                  <h3>National Gold Medal, Scholastic Art &amp; Writing Awards</h3>
-                  <span class="h-issuer">Alliance for Young Artists &amp; Writers</span>
-                  <p>Earned National Gold Medal recognition in the nation's longest-running recognition program for creative teens, advancing from regional Gold Key honors to national adjudication.</p>
-                </div>
-              </li>
-
-              <li>
-                <span class="h-letter">B)</span>
-                <div>
-                  <h3>AIME Qualifier</h3>
-                  <span class="h-issuer">Mathematical Association of America (MAA)</span>
-                  <p>Qualified for the American Invitational Mathematics Examination, a selective national math competition for top-performing AMC scorers.</p>
-                </div>
-              </li>
-
-              <li>
-                <span class="h-letter">C)</span>
-                <div>
-                  <h3>Thomas B. Walker III Outstanding Scholar Award</h3>
-                  <span class="h-issuer">St. Mark's School of Texas</span>
-                  <p>Awarded annually at St. Mark's School of Texas to a scholar showing superior mastery of subjects, curiosity, and dedication to learning.</p>
-                </div>
-              </li>
-            </ol>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section contact-sec" id="contact">
-      <div class="container">
-        <div class="contact-box spotlight">
-          <div class="contact-head">
-            <h2>Get in touch</h2>
-            <p>Reach out about astrophysics research, climate tech, groundwater projects, rocketry, or dhilan.talks.</p>
-          </div>
-
-          <div class="email-bar">
-            <a class="email-address" href="mailto:dhilan.saluja@gmail.com">dhilan.saluja@gmail.com</a>
-            <button type="button" class="copy-btn" id="copy-email" data-email="dhilan.saluja@gmail.com">Copy Email</button>
-          </div>
-
-          <div class="social-row">
-            <a class="social-link" href="https://www.linkedin.com/in/dhilansaluja/" target="_blank" rel="noopener noreferrer">
-              <span>LinkedIn</span>
-              <strong>linkedin.com/in/dhilansaluja ↗</strong>
-            </a>
-            <a class="social-link" href="https://www.youtube.com/@DhilanSaluja" target="_blank" rel="noopener noreferrer">
-              <span>YouTube</span>
-              <strong>youtube.com/@DhilanSaluja ↗</strong>
-            </a>
-            <a class="social-link" href="https://github.com/dhilans2012" target="_blank" rel="noopener noreferrer">
-              <span>GitHub</span>
-              <strong>github.com/dhilans2012 ↗</strong>
+          <div class="yt-btn-row">
+            <a class="yt-cta" href="https://www.youtube.com/@DhilanSaluja" target="_blank" rel="noopener noreferrer">
+              WATCH @DHILANSALUJA ON YOUTUBE ↗
             </a>
           </div>
         </div>
+
+        <div class="yt-right">
+          <div class="yt-giant-num">1,500+</div>
+          <div class="yt-giant-sub">YOUTUBE SUBSCRIBERS</div>
+
+          <!-- Interactive Video Topic Pitch Box (Non-LinkedIn!) -->
+          <form class="pitch-box" id="pitch-form">
+            <label for="pitch-input" class="pitch-label">GOT A WILD CLIMATE TECH IDEA? PITCH A VIDEO:</label>
+            <div class="pitch-row">
+              <input
+                type="text"
+                id="pitch-input"
+                class="pitch-input"
+                placeholder="e.g. enhanced geothermal, sand batteries..."
+                autocomplete="off"
+              />
+              <button type="submit" class="pitch-submit">PITCH ↗</button>
+            </div>
+            <div class="pitch-random-row">
+              <button type="button" class="pitch-random" id="pitch-random">Give me a random topic</button>
+              <span class="pitch-status" id="pitch-status"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ASYMMETRIC SPLIT: SCHOOL + HONORS (WHITE, NO AP SCORES, NO CLUBS) | NOW & BEYOND RESUME (COBALT) -->
+    <section class="split-section" id="record">
+      <div class="split-left">
+        <h2>SCHOOL &amp; HONORS</h2>
+
+        <div class="record-block">
+          <h3>St. Mark's School of Texas</h3>
+          <p class="record-meta">Dallas, Texas · Class of 2030</p>
+        </div>
+
+        <div class="honors-block">
+          <div class="honors-label">SELECTED AWARDS</div>
+          <ol class="award-rows">
+            <li>
+              <span class="award-idx">A)</span>
+              <div>
+                <strong>National Gold Medal, Scholastic Art &amp; Writing Awards</strong>
+                <span>Alliance for Young Artists &amp; Writers</span>
+              </div>
+            </li>
+            <li>
+              <span class="award-idx">B)</span>
+              <div>
+                <strong>AIME Qualifier</strong>
+                <span>Mathematical Association of America (MAA)</span>
+              </div>
+            </li>
+            <li>
+              <span class="award-idx">C)</span>
+              <div>
+                <strong>Thomas B. Walker III Outstanding Scholar Award</strong>
+                <span>St. Mark's School of Texas</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="split-right">
+        <div>
+          <h2>NOW / BEYOND THE RESUME</h2>
+          <ul class="now-list">
+            <li>
+              <span class="now-k">RESEARCHING</span>
+              <p>Candidate Texas farms for Well Water Finders' Water for Earth surveys, plus exoplanet thermal cooling histories with Harvard CfA.</p>
+            </li>
+            <li>
+              <span class="now-k">FILMING</span>
+              <p>Short climate tech and clean energy explainers for dhilan.talks on YouTube.</p>
+            </li>
+            <li>
+              <span class="now-k">BUILDING</span>
+              <p>Sustainable competition rockets in Dallas, plus small software tools with React Native and vanilla JS.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="lang-box">
+          <h3>TOOLS &amp; LANGUAGES</h3>
+          <div class="mini-tags">
+            <span>Astrophysics</span>
+            <span>Data Analysis</span>
+            <span>Excel</span>
+            <span>Climate Tech</span>
+            <span>Policy</span>
+            <span>Prototyping</span>
+            <span>React Native</span>
+            <span>Creative Writing</span>
+            <span>Public Speaking</span>
+          </div>
+          <div class="lang-row">
+            <span>English (Native)</span>
+            <span>Spanish (Conversational)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT WALL (UPDATED TO DHILAN.SALUJA@GMAIL.COM) -->
+    <section class="contact-section" id="contact">
+      <div class="contact-top">
+        <h2>SAY HELLO</h2>
+        <div class="email-wrap">
+          <a class="giant-email" href="mailto:dhilan.saluja@gmail.com">dhilan.saluja@gmail.com</a>
+          <button type="button" class="copy-email-btn" id="copy-email" data-email="dhilan.saluja@gmail.com">COPY EMAIL</button>
+        </div>
+      </div>
+
+      <div class="contact-tiles">
+        <a class="contact-tile" href="https://www.linkedin.com/in/dhilansaluja/" target="_blank" rel="noopener noreferrer">
+          <span>LINKEDIN</span>
+          <strong>/in/dhilansaluja ↗</strong>
+        </a>
+        <a class="contact-tile" href="https://www.youtube.com/@DhilanSaluja" target="_blank" rel="noopener noreferrer">
+          <span>YOUTUBE</span>
+          <strong>@DhilanSaluja ↗</strong>
+        </a>
+        <a class="contact-tile" href="https://github.com/dhilans2012" target="_blank" rel="noopener noreferrer">
+          <span>GITHUB</span>
+          <strong>dhilans2012 ↗</strong>
+        </a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <span>© <span id="year">2026</span> Dhilan Saluja</span>
-      <span>Dallas, Texas</span>
-      <a href="#top">Back to top ↑</a>
-    </div>
+    <span>© <span id="year">2026</span> DHILAN SALUJA</span>
+    <span>DALLAS, TEXAS · HAND-CODED WITHOUT FRAMEWORKS</span>
+    <a href="#top">BACK TO TOP ↑</a>
   </footer>
 
-  <script src="./app.js?v=3"></script>
+  <script src="./app.js?v=4"></script>
 </body>
 </html>
