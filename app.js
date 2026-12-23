@@ -339,44 +339,7 @@
   });
 
   /* ========================================================================
-     3. RABBIT HOLES INTERACTIVE NOTEBOOK
-     ======================================================================== */
-  const qNotes = [
-    {
-      label: 'NOTE 01 · EXOPLANETS',
-      text: "Internal heat drives everything from magnetic fields to outgassing. Digging into mantle cooling models at the CfA shows how small differences in core fraction or composition completely rewrite a planet's long-term evolution."
-    },
-    {
-      label: 'NOTE 02 · GROUNDWATER',
-      text: "A lot of small and community-serving farms still gamble on blind well drilling. Screening farms for Well Water Finders' Water for Earth program made me realize how huge the gap is between existing subsurface sensing tech and the people who actually need it."
-    },
-    {
-      label: 'NOTE 03 · ROCKETS',
-      text: 'Competition rockets have tight altitude and duration windows. Swapping standard components for greener materials forces you to rethink mass budgets, structural stiffness, and recovery tolerances from the start.'
-    },
-    {
-      label: 'NOTE 04 · CLIMATE MEDIA',
-      text: 'Running dhilan.talks taught me that pacing matters just as much as accuracy. If you can hook someone in the first 3 seconds with a real physical mechanism instead of vague climate slogans, they actually stick around for the engineering.'
-    }
-  ];
-
-  const qCells = Array.from(document.querySelectorAll('.q-cell'));
-  const qLabel = document.getElementById('q-readout-label');
-  const qText = document.getElementById('q-readout-text');
-
-  qCells.forEach((cell) => {
-    cell.addEventListener('click', () => {
-      const idx = Number(cell.dataset.q || 0);
-      const entry = qNotes[idx];
-      if (!entry) return;
-      qCells.forEach((c) => c.classList.toggle('is-selected', c === cell));
-      if (qLabel) qLabel.textContent = entry.label;
-      if (qText) qText.textContent = entry.text;
-    });
-  });
-
-  /* ========================================================================
-     4. DHILAN.TALKS TOPIC PITCHER
+     3. DHILAN.TALKS TOPIC PITCHER
      ======================================================================== */
   const sampleTopics = [
     'Enhanced geothermal drilling in Texas',

@@ -434,111 +434,6 @@ button {
 }
 
 /* ==========================================================================
-   RABBIT HOLES / QUESTIONS (NON-LINKEDIN INTERACTIVE SPREAD)
-   ========================================================================== */
-.questions-section {
-  background: var(--white);
-  border-bottom: 3px solid var(--ink);
-}
-
-.questions-head {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 1rem;
-  padding: clamp(2.5rem, 5vw, 4rem) clamp(1.25rem, 4vw, 3rem) 1.5rem;
-  border-bottom: 3px solid var(--ink);
-}
-
-.questions-head h2 {
-  margin: 0;
-  font-size: clamp(1.85rem, 3.8vw, 3.1rem);
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1;
-}
-
-.questions-head p {
-  margin: 0;
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  color: var(--muted);
-}
-
-.q-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-bottom: 3px solid var(--ink);
-}
-
-.q-cell {
-  background: var(--white);
-  border: none;
-  border-right: 2px solid var(--ink);
-  padding: clamp(1.4rem, 2.5vw, 2rem);
-  display: flex;
-  flex-direction: column;
-  gap: 0.85rem;
-  text-align: left;
-  transition: background-color 140ms ease, color 140ms ease;
-}
-
-.q-cell:last-child {
-  border-right: none;
-}
-
-.q-cell:hover {
-  background: var(--offwhite);
-}
-
-.q-cell.is-selected {
-  background: var(--cobalt);
-  color: var(--white);
-}
-
-.q-tag {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 700;
-  color: var(--cobalt);
-}
-
-.q-cell.is-selected .q-tag {
-  color: var(--lime);
-}
-
-.q-cell strong {
-  font-size: 1.08rem;
-  font-weight: 700;
-  line-height: 1.32;
-}
-
-.q-readout {
-  background: var(--lime);
-  color: var(--ink);
-  padding: clamp(1.5rem, 3vw, 2.25rem) clamp(1.25rem, 4vw, 3rem);
-  display: grid;
-  grid-template-columns: 240px 1fr;
-  gap: 1.5rem;
-  align-items: baseline;
-}
-
-.q-readout-label {
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  font-weight: 700;
-}
-
-.q-readout p {
-  margin: 0;
-  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
-  font-weight: 500;
-  line-height: 1.5;
-  max-width: 72ch;
-}
-
-/* ==========================================================================
    DHILAN.TALKS — RAW BLACK + CHARTREUSE YOUTUBE + INTERACTIVE PITCH BOX
    ========================================================================== */
 .yt-section {
@@ -1004,26 +899,6 @@ button {
 /* ==========================================================================
    RESPONSIVE
    ========================================================================== */
-@media (max-width: 1020px) {
-  .q-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .q-cell:nth-child(2) {
-    border-right: none;
-  }
-
-  .q-cell:nth-child(1),
-  .q-cell:nth-child(2) {
-    border-bottom: 2px solid var(--ink);
-  }
-
-  .q-readout {
-    grid-template-columns: 1fr;
-    gap: 0.5rem;
-  }
-}
-
 @media (max-width: 960px) {
   .hero-bottom,
   .yt-inner,
@@ -1078,19 +953,6 @@ button {
 @media (max-width: 640px) {
   .topbar-nav {
     display: none;
-  }
-
-  .q-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .q-cell {
-    border-right: none;
-    border-bottom: 2px solid var(--ink);
-  }
-
-  .q-cell:last-child {
-    border-bottom: none;
   }
 
   .canvas-hud {
