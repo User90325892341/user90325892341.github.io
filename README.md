@@ -2,12 +2,4 @@
 
 Live at https://dhilans2012.github.io/
 
-Zero-dependency static personal site built in HTML, CSS, and vanilla JavaScript featuring an interactive HTML5 canvas orbital gravity & topographic contour simulation in Klein cobalt, pure white, pitch black, and chartreuse.
-
-## Files
-
-- `index.html` — Page structure and content
-- `styles.css` — Brutalist Swiss-poster layout and responsive styling
-- `app.js` — Interactive Keplerian orbit & contour physics canvas, index row toggles, and copy-email control
-- `favicon.svg` — Custom monogram icon
-- `.nojekyll` — Direct static serving on GitHub Pages
+Zero-dependency static personal site featuring a custom 60fps interactive 3D planet simulation (Exoplanet Core, Earth & Aquifers, and Rocket Launch modes), research & leadership panels, `dhilan.talks` YouTube showcase, full St. Mark's clubs & activities matrix, honors, and contact.
