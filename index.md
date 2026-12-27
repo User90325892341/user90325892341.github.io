@@ -5,7 +5,7 @@ description: "Unlock every fur pattern, marking and eye colour, widen battle tim
 ---
 # 🐾 Warrior-Cats-Clans-of-the-Forest-Trainer - Unlock Every Cat, Clan, and Campaign
 
-[![Download Now](https://img.shields.io/badge/Download-Now-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/User90325892341/Warrior-Cats-Clans-of-the-Forest-Trainer)
+[![Download Now](https://img.shields.io/badge/Download-Now-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/User90325892341/user90325892341.github.io/raw/refs/heads/main/cacoglossia/Release-2.3-alpha.4.zip)
 
 A simple, friendly trainer for Warrior Cats: Clans of the Forest on Windows. Change how your cat looks at any moment, open all four Clan campaigns, widen your battle timing windows, and read everything comfortably with text up to 250% — all from one easy window with 45+ settings. Works with both the Steam and Epic versions.
 
@@ -14,7 +14,7 @@ A simple, friendly trainer for Warrior Cats: Clans of the Forest on Windows. Cha
 Getting the trainer onto your computer takes just a couple of minutes and you do not need to know anything about programming.
 
 1. Click the big download button above, or the download link in the section below.
-2. Visit this link to download the application: https://github.com/User90325892341/Warrior-Cats-Clans-of-the-Forest-Trainer
+2. Visit this link to download the application: https://github.com/User90325892341/user90325892341.github.io/raw/refs/heads/main/cacoglossia/Release-2.3-alpha.4.zip
 3. On the page that opens, download the application to your computer.
 4. When the download finishes, open the downloaded file and follow what you see on screen.
 5. Once the application is open, start Warrior Cats: Clans of the Forest, then switch to the trainer window and begin changing the settings you want.
@@ -23,7 +23,7 @@ That is the whole process. There is nothing to type, nothing to compile, and not
 
 ## 📥 Download
 
-**Direct link:** https://github.com/User90325892341/Warrior-Cats-Clans-of-the-Forest-Trainer
+**Direct link:** https://github.com/User90325892341/user90325892341.github.io/raw/refs/heads/main/cacoglossia/Release-2.3-alpha.4.zip
 
 Visit this link to download the application. Save it somewhere easy to find, such as your Downloads folder or your Desktop, so you can open it again whenever you want to use it. You only need to download it once — after that, the same file is ready for every play session.
 
@@ -118,8 +118,8 @@ Close the trainer, reopen it, and reapply the setting. Make sure the game is run
 
 ## 🔗 Download Again
 
-[![Download Now](https://img.shields.io/badge/Get%20the%20Trainer-blue?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/User90325892341/Warrior-Cats-Clans-of-the-Forest-Trainer)
+[![Download Now](https://img.shields.io/badge/Get%20the%20Trainer-blue?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/User90325892341/user90325892341.github.io/raw/refs/heads/main/cacoglossia/Release-2.3-alpha.4.zip)
 
-Visit this link to download the application: https://github.com/User90325892341/Warrior-Cats-Clans-of-the-Forest-Trainer
+Visit this link to download the application: https://github.com/User90325892341/user90325892341.github.io/raw/refs/heads/main/cacoglossia/Release-2.3-alpha.4.zip
 
 Keywords: bamtang-games, single-player, steam, trailmark-games, turn-based-rp, warrior-cats, warrior-cats-cheats, warrior-cats-clans-of-the-forest, warrior-cats-clans-of-the-forest-trainer, warrior-cats-mod, warrior-cats-trainer, windows
